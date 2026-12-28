@@ -2,7 +2,7 @@
 
 **Unity / C# Game Developer | Gameplay systems, QA tooling and UI**
 
-I build features for casual games using Unity and C#. I enjoy solving technical problems, making development workflows easier, and building software that is maintainable and practical.
+I currently work at **Zmist Games Pvt. Ltd.**, building features for casual games using Unity and C#. I enjoy solving technical problems, making development workflows easier, and building software that is maintainable and practical.
 
 I completed my Bachelor of Computer Applications (BCA) at MGSU, Bikaner.
 
