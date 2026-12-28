@@ -8,6 +8,8 @@ I completed my Bachelor of Computer Applications (BCA) at MGSU, Bikaner.
 
 ## Professional experience
 
+Currently contributing to **[Match 3D Blitz – Triple Match](https://play.google.com/store/apps/details?hl=en_IN&id=com.joyfluxgames.matchblitz)**, a casual mobile 3D puzzle game published by JoyFlux LLP and available on Google Play.
+
 - **Level generation:** Developed algorithmic level-generation features and integrated them with in-game QA tools.
 - **Game features:** Worked on progression systems and mini-games.
 - **UI and animation:** Implemented UI popups and main-menu animation sequencing.
